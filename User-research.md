@@ -1,4 +1,6 @@
-In order to make siuba tutorials easy to use and educational, we'd like to tag along while you try some content.
+This siuba course ride-along is designed to learn about your experience with the course.
+We want to know what is easy and what is hard to do.
+Your feedback helps ensure it's easy to use and educational.
 
 Setup
 
